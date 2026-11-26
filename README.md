@@ -118,3 +118,10 @@ new CRUDView({
 </pre>
 
 <p>Note: windntrees-1.2.3.js updates are not applicable to com.invincibletec.windntrees as of now, repository will be updated soon.</p>
+
+## Make a Volunteer Payment
+
+If you find this project helpful, consider supporting its development with a voluntary contribution:
+
+### Local / Direct Transfers (Pakistan)
+* **IBAN:** `PK81MEZN0038010100554386`
